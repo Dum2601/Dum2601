@@ -41,7 +41,7 @@ Today, my focus is primarily on **Data Science**, growing through **JavaScript**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 
-![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
