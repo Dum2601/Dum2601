@@ -6,7 +6,7 @@
 
 I am a **Bachelor's/Specialist degree holder** with plans to pursue further academic paths.
 My journey began with **Arduino** in my teenage years—unlocking the worlds of **C, C++ and Java**.
-Today, my focus is primarily on **Data Science**, growing through **JavaScript** and **Python**, while also considering **Ruby** for back-end development.
+Today, my focus is primarily on **Data Science**, growing through **Typescript**, **Golang** and **Python**.
 
 ---
 
