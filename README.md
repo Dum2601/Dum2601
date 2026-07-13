@@ -4,6 +4,8 @@
 
 **Brazil-based Programmer // Digital Wanderer // Knowledge Seeker**
 
+[Presentation Page](https://dum2601.github.io/Portfolio_page/#)
+
 I am a **Bachelor's/Specialist degree holder** with plans to pursue further academic paths.
 My journey began with **Arduino** in my teenage years—unlocking the worlds of **C, C++ and Java**.
 Today, my focus is primarily on **Data Science**, growing through **Typescript**, **Golang** and **Python**.
