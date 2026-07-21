@@ -33,7 +33,8 @@ Today, my focus is primarily on **Data Science**, growing through **Typescript**
 * **Software Analyst — Polisystem**
 * **Software Tester — Polisystem**
 * **Software Implementation Team — Polisystem**
-* **Support Analyst JR — Freire LTDA (Current)**
+* **Support Analyst JR — Freire LTDA**
+* **System Analyst — Komanda F5 (Current)**
 
 ---
 
