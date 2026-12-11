@@ -29,11 +29,12 @@ Today, my focus is primarily on **Data Science**, growing through **Typescript**
 
 ## **💼 Professional Experience**
 
-* **Computer Technician (Freelancer)**
+* **Computer Technician - Freelancer**
 * **Software Analyst — Polisystem**
 * **Software Tester — Polisystem**
 * **Software Implementation Team — Polisystem**
 * **Support Analyst JR — Freire LTDA**
+* **Developer — Freelancer (Current)**
 * **System Analyst — Komanda F5 (Current)**
 
 ---
