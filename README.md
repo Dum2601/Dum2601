@@ -75,6 +75,10 @@ Today, my focus is primarily on **Data Science**, growing through **Typescript**
 ![Commits this week](https://img.shields.io/github/commit-activity/w/Dum2601/Dum2601?label=Commits%20esta%20semana)
 
 
+
+
+
+
 ![repos](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dum2601&theme=tokyonight)
 ![commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Dum2601&theme=tokyonight)
 
