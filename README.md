@@ -68,18 +68,12 @@ Today, my focus is primarily on **Data Science**, growing through **Typescript**
 ### 🔷 Commits this month
 
 ![Commits this month](https://img.shields.io/github/commit-activity/m/Dum2601/Dum2601?label=Commits%20this%20month&style=for-the-badge)
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dum2601&hide_border=true&area=true&custom_title=Activity%20Last%2030%20Days" />
-</p>
 
 ---
 
 ### 🔸 Commits this week
 
 ![Commits this week](https://img.shields.io/github/commit-activity/w/Dum2601/Dum2601?label=Commits%20this%20week&style=for-the-badge)
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dum2601&hide_border=true&area=true&custom_title=Activity%20Last%207%20Days" />
-</p>
 
 ---
 
