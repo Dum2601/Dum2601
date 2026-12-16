@@ -59,25 +59,7 @@ Today, my focus is primarily on **Data Science**, growing through **Typescript**
 
 ![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)
 
-
 ---
-
-## **📈 GitHub Stats**
-
-## 📈 Commit Frequency
-
-### 🔷 Commits this month
-![Commits this month](https://img.shields.io/github/commit-activity/m/Dum2601/Dum2601?label=Commits%20este%20mês)
-
----
-
-### 🔸 Commits this week
-![Commits this week](https://img.shields.io/github/commit-activity/w/Dum2601/Dum2601?label=Commits%20esta%20semana)
-
-
-
-
-
 
 ![repos](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dum2601&theme=tokyonight)
 ![commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Dum2601&theme=tokyonight)
